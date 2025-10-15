@@ -1,6 +1,17 @@
 {
   "resources": {
     "models": {
+      "cottage": {
+        "path" : "cottage/Cottage_1.obj",
+        "flip_uvs" : true
+      },
+      "tree": {
+        "path": "trees/Gledista_Triacanthos.obj",
+        "flip_uvs": true
+      },  "tree2": {
+        "path": "trees/Gledista_Triacanthos_2.obj",
+        "flip_uvs": true
+    }
     }
   },
   "window": {
